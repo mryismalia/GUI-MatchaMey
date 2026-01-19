@@ -1,0 +1,11 @@
+# Folder hasil compile (sampah)
+target/
+
+# File settingan VS Code (biar gak bentrok sama settingan orang lain)
+.vscode/
+.idea/
+*.iml
+
+# File sampah sistem
+.DS_Store
+Thumbs.db
